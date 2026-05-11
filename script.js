@@ -1,4 +1,5 @@
 let doadores = [];
 
 let form = document.getElementById("formDoacao");
-let menssagem = document.getElementById("mensagem");
+let mensagem = document.getElementById("mensagem");
+let lista = document.getElementById("lista");
