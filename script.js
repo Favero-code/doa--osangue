@@ -46,5 +46,14 @@ if(idade < 16){
 mensagem.innerHTML = "Precisa ter 16 anos";
 return;
 }
+if(peso < 50){
+mensagem.innerHTML = "Peso abaixo do mínimo";
+return;
+}
+
+if(isNaN(telefone)){
+mensagem.innerHTML = "Telefone só número";
+return;
+}
 return;
 }
