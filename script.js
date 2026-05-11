@@ -19,3 +19,8 @@ form.addEventListener("submit", function(e){
     let estado = document.getElementById("estado").value;
 
 });
+
+if(email == ""){
+mensagem.innerHTML = "Digite email";
+return;
+}
