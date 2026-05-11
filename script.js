@@ -57,3 +57,16 @@ return;
 }
 return;
 }
+
+let pessoa = {
+nome:nome,
+email:email,
+idade:idade,
+peso:peso,
+tipoSanguineo:tipo,
+telefone:telefone,
+cidade:cidade,
+estado:estado
+};
+
+doadores.push(pessoa);
