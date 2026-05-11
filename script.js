@@ -20,7 +20,31 @@ form.addEventListener("submit", function(e){
 
 });
 
-if(email == ""){
-mensagem.innerHTML = "Digite email";
+if(
+nome == "" ||
+email == "" ||
+idade == "" ||
+peso == "" ||
+tipo == "" ||
+telefone == "" ||
+cidade == "" ||
+estado == ""
+){
+mensagem.innerHTML = "Faltou preencher campos";
+
+if(nome.split(" ").length < 2){
+mensagem.innerHTML = "Digite nome e sobrenome";
+return;
+}
+
+if(email.indexOf("@") == -1){
+mensagem.innerHTML = "Email inválido";
+return;
+}
+
+if(idade < 16){
+mensagem.innerHTML = "Precisa ter 16 anos";
+return;
+}
 return;
 }
